@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rail_blue">#073B8E</color>
+    <color name="rail_blue_dark">#032B69</color>
+    <color name="signal_green">#0F7B4F</color>
+    <color name="warning_yellow">#FFD51D</color>
+    <color name="soft_yellow">#FFF4B3</color>
+    <color name="surface_blue">#EAF2FF</color>
+    <color name="divider_blue">#B8CEF2</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#111111</color>
+</resources>

@@ -1,0 +1,92 @@
+[
+  {
+    "nameEnglish": "Mandya",
+    "nameKannada": "ಮಂಡ್ಯ",
+    "trains": [
+      {
+        "number": "16220",
+        "nameEnglish": "Tirupati Express",
+        "nameKannada": "ತಿರುಪತಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+        "platform": 2,
+        "departure": "06:40 PM",
+        "coachSequence": ["Engine", "General", "Ladies", "S1", "S2", "S3"]
+      },
+      {
+        "number": "16591",
+        "nameEnglish": "Hampi Express",
+        "nameKannada": "ಹಂಪಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+        "platform": 1,
+        "departure": "07:05 PM",
+        "coachSequence": ["Engine", "General", "S1", "S2", "S3", "Sleeper"]
+      },
+      {
+        "number": "06255",
+        "nameEnglish": "Mysuru Passenger",
+        "nameKannada": "ಮೈಸೂರು ಪ್ಯಾಸೆಂಜರ್",
+        "platform": 3,
+        "departure": "07:30 PM",
+        "coachSequence": ["Engine", "General", "Ladies", "General", "Chair Car"]
+      }
+    ]
+  },
+  {
+    "nameEnglish": "Ramanagara",
+    "nameKannada": "ರಾಮನಗರ",
+    "trains": [
+      {
+        "number": "07345",
+        "nameEnglish": "Bengaluru MEMU",
+        "nameKannada": "ಬೆಂಗಳೂರು ಮೆಮು",
+        "platform": 1,
+        "departure": "05:55 PM",
+        "coachSequence": ["Engine", "General", "Ladies", "General", "General"]
+      },
+      {
+        "number": "16536",
+        "nameEnglish": "Gol Gumbaz Express",
+        "nameKannada": "ಗೋಲ್ ಗುಂಬಜ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+        "platform": 2,
+        "departure": "06:25 PM",
+        "coachSequence": ["Engine", "General", "S1", "S2", "S3", "AC"]
+      },
+      {
+        "number": "16024",
+        "nameEnglish": "Malagudi Express",
+        "nameKannada": "ಮಾಲ್ಗುಡಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+        "platform": 1,
+        "departure": "06:50 PM",
+        "coachSequence": ["Engine", "General", "Ladies", "S1", "S2"]
+      }
+    ]
+  },
+  {
+    "nameEnglish": "Channapatna",
+    "nameKannada": "ಚನ್ನಪಟ್ಟಣ",
+    "trains": [
+      {
+        "number": "16235",
+        "nameEnglish": "Mysuru Express",
+        "nameKannada": "ಮೈಸೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+        "platform": 2,
+        "departure": "04:45 PM",
+        "coachSequence": ["Engine", "General", "Ladies", "S1", "S2", "S3"]
+      },
+      {
+        "number": "07313",
+        "nameEnglish": "Local Passenger",
+        "nameKannada": "ಸ್ಥಳೀಯ ಪ್ಯಾಸೆಂಜರ್",
+        "platform": 1,
+        "departure": "05:15 PM",
+        "coachSequence": ["Engine", "General", "General", "Ladies", "General"]
+      },
+      {
+        "number": "16558",
+        "nameEnglish": "Rajya Rani Express",
+        "nameKannada": "ರಾಜ್ಯ ರಾಣಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+        "platform": 3,
+        "departure": "06:10 PM",
+        "coachSequence": ["Engine", "General", "S1", "S2", "S3", "AC"]
+      }
+    ]
+  }
+]

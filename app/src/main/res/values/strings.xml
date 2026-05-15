@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma Platform</string>
+    <string name="app_title">ನಮ್ಮ Platform</string>
+    <string name="app_subtitle">Kannada-first local station guide</string>
+    <string name="select_station">Live Station</string>
+    <string name="station_hint">Choose the station where you are standing</string>
+    <string name="station_dropdown_closed">%1$s  ▼</string>
+    <string name="station_dropdown_open">%1$s  ▲</string>
+    <string name="next_three_trains">Next 3 Trains</string>
+    <string name="selected_train">Selected: %1$s on Platform %2$d</string>
+    <string name="tap_train_hint">Tap any train card to change the spoken announcement.</string>
+    <string name="help_me">Help Me - Speak Announcement</string>
+    <string name="tts_loading">Preparing Kannada voice...</string>
+    <string name="tts_ready">Kannada audio is ready.</string>
+    <string name="tts_not_ready">Text-to-speech is not available on this device.</string>
+    <string name="tts_install_kannada">Kannada voice may need to be installed in device settings.</string>
+    <string name="data_fallback_notice">Sample train data loaded. Check stations.json if your own data is missing.</string>
+    <string name="train_name">%1$s  %2$s / %3$s</string>
+    <string name="platform_info">Platform %1$d</string>
+    <string name="departure_info">%1$s</string>
+    <string name="departure_label">Departure</string>
+    <string name="coach_label">Coach sequence</string>
+    <string name="kannada_announcement">%1$s ನಿಲ್ದಾಣದಲ್ಲಿ %2$s ರೈಲು ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಸಂಖ್ಯೆ %3$dಕ್ಕೆ ಬರುತ್ತದೆ. ಕೋಚ್ ಕ್ರಮ: %4$s.</string>
+</resources>
